@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Tasks</title>
+    <meta name="description" content="A beautiful and intuitive task manager.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <!-- Phosphor Icons for premium icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+<body>
+    <div class="background">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+    </div>
+
+    <main class="app-container">
+        <header class="header">
+            <div>
+                <h1>Tasks</h1>
+                <p class="date" id="current-date">Today</p>
+            </div>
+            <div class="header-icon"><i class="ph ph-check-square-offset"></i></div>
+        </header>
+
+        <form id="todo-form" class="input-group">
+            <input type="text" id="todo-input" placeholder="What needs to be done?" autocomplete="off">
+            <button type="submit" class="add-btn">
+                <i class="ph ph-plus"></i>
+            </button>
+        </form>
+
+        <div class="todo-list-container">
+            <ul id="todo-list" class="todo-list">
+                <!-- Todos will be injected here -->
+            </ul>
+        </div>
+
+        <footer class="footer">
+            <div class="stats">
+                <span id="task-count">0 tasks</span>
+            </div>
+            <button id="clear-completed" class="clear-btn">Clear completed</button>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
